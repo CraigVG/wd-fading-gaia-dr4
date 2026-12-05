@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this analysis, please cite it and the original survey data."
-title: "Optical fading of white dwarfs in Gaia DR4 epoch photometry"
+title: "Optical fading of white dwarfs in Gaia DR4: light curves, image measurements, reduction scripts, and prior-report searches"
 type: software
 authors:
   - given-names: Craig
     family-names: Vander Galien
     orcid: https://orcid.org/0009-0002-7714-2210
     affiliation: Independent researcher
-version: 0.1.0
+version: 1.0.1
 date-released: 2026-12-05
 license: MIT
+repository-code: "https://github.com/CraigVG/wd-fading-gaia-dr4"

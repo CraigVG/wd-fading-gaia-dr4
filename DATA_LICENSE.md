@@ -1,13 +1,16 @@
-# Data and figure licensing
+# Code, data and figure licensing
 
-Craig Vander Galien licenses his original derived tables, analysis products and figures under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), to the extent that he holds rights in them. Attribute the author and cite the survey sources and this analysis; indicate changes.
+The [MIT License](LICENSE) covers the code. Craig Vander Galien licenses his original derived tables, analysis products and figures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent that he holds rights in them. Credit the author, cite this analysis and the original survey sources, and indicate changes.
 
-The original survey measurements included as archive extracts remain subject to their providers' rights, credits and terms. This license does not relicense third-party data or grant rights the author does not hold. In particular:
+Third-party measurements, catalog entries and image extracts retain their providers' terms, including when reproduced in a derived product.
 
-- ESA/Gaia/DPAC: [DR4 credit instructions and terms](https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/); also Gentile Fusillo et al. white-dwarf catalog at CDS.
-- ATLAS: [Forced Photometry Server](https://fallingstar-data.com/forcedphot/) and [NASA PDS CATCH terms](https://catch.astro.umd.edu/terms); original data in the unmodified forced-photometry text files.
-- ZTF: [NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [DR24 release notes](https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr24/ztf_release_notes_dr24.pdf); catalog extracts obtained through SNAD.
-- DECam: [NOIRLab Source Catalog](https://datalab.noirlab.edu/data/nsc), individual calibrated public exposures from the NOIRLab Astro Data Archive.
-- Pan-STARRS1: [STScI acknowledgements](https://stdatu.stsci.edu/publishing/mission-acknowledgements); Legacy Surveys: [Data Lab acknowledgements](https://datalab.noirlab.edu/data/legacy-surveys).
+- **Gaia DR4.** Credit ESA/Gaia/DPAC. The bundled Gaia Archive extracts retain **CC BY-NC 3.0 IGO**. Commercial use requires separate ESA authorization. [ESA archive terms](https://www.cosmos.esa.int/web/esdc/terms-and-conditions) and [Gaia DR4 credit instructions](https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/).
+- **ATLAS.** Credit the ATLAS survey and Forced Photometry Server for the target light curves, and ATLAS and the NASA Planetary Data System Small Bodies Node for the public image cutouts located through CATCH. Retain the survey acknowledgments and cite Tonry et al. (2018), Smith et al. (2020), Heinze et al. (2018) and Shingles et al. (2021). [Forced Photometry Server](https://fallingstar-data.com/forcedphot/) and [CATCH](https://catch.astro.umd.edu/about).
+- **ZTF.** Public ZTF releases are available through NASA/IPAC IRSA. Credit ZTF and IRSA for survey products and SNAD for its catalog service. Cite Masci et al. (2019) and Malanchev et al. (2023), respectively. [ZTF at IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [SNAD](https://ztf.snad.space/).
+- **DECam.** The bundled tables contain measurements and metadata from public exposures. Credit DECam, DES, the NOIRLab Astro Data Archive and the NOIRLab Source Catalog (Nidever et al. 2021). [Astro Data Archive](https://astroarchive.noirlab.edu/) and [Source Catalog](https://datalab.noirlab.edu/data/nsc).
+- **SkyMapper DR4.** The ANU SkyMapper Team provides the survey data through ASVO under CC BY 4.0. Credit ANU/SkyMapper and ASVO, and cite Onken et al. (2024) and the release DOI. [DR4 data record](https://doi.org/10.25914/5M47-S621) and [credit instructions](https://skymapper.anu.edu.au/how-to-cite/).
+- **CDS/VizieR.** Credit CDS and the original catalog authors for query extracts, including Guidry et al. (2021), Table 5, and the Gentile Fusillo et al. white-dwarf catalog. [Guidry Table 5 at VizieR](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/912/125/table5).
+- **PolarCat.** The bundled match summary uses the catalog of polars, low-accretion-rate polars and candidate systems at the Leibniz Institute for Astrophysics Potsdam. Cite Schwope (2025, A&A, 698, A106) when using these catalog results. [PolarCat](https://www.aip.de/en/members/axel-schwope/polarcat/).
+- **Pan-STARRS1 and Legacy Surveys.** Credit PS1 and STScI/MAST for the Pan-STARRS1 metadata, and the Legacy Surveys and NOIRLab Data Lab for field context. [STScI acknowledgments](https://stdatu.stsci.edu/publishing/mission-acknowledgements) and [Legacy Surveys acknowledgments](https://datalab.noirlab.edu/data/legacy-surveys).
 
-Full acknowledgement and citation details appear in [README.md](README.md). The MIT code license is separate.
+Full survey acknowledgments appear in the [README](README.md).

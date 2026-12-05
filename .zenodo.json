@@ -1,0 +1,26 @@
+{
+  "title": "Optical fading of white dwarfs in Gaia DR4: light curves, image measurements, reduction scripts, and prior-report searches",
+  "description": "Supporting code, light curves, image-subtraction measurements, localization tables, figures, and prior-report search logs for six optical fading white dwarf catalog sources identified in Gaia DR4 epoch photometry and verified with independent ATLAS, ZTF, and DECam observations, including the repeat low state of WDJ055851.55-144914.57 through 2026 December 5.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "keywords": [
+    "white dwarfs",
+    "Gaia DR4",
+    "optical variability",
+    "ATLAS",
+    "ZTF",
+    "DECam",
+    "time-domain astronomy",
+    "WDJ0558-1449"
+  ],
+  "notes": "Code is licensed under the MIT License (LICENSE). Original derived tables, analysis products, and figures by Craig Vander Galien are licensed under CC BY 4.0 (DATA_LICENSE.md). Bundled third-party survey extracts remain subject to their respective providers' rights, credits, and terms—including ESA/Gaia/DPAC (CC BY-NC 3.0 IGO; non-commercial use without separate ESA authorization), ATLAS/NASA PDS CATCH, ZTF/IRSA/SNAD, NOIRLab/DECam, Pan-STARRS1/STScI, SkyMapper (CC BY), CDS/VizieR, and PolarCat—and are not relicensed by this archive. AI tools assisted under the author's direction in scripting, literature searches, and adversarial reviews; all underlying measurements come from cited public survey archives.",
+  "version": "1.0.1"
+}
