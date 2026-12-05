@@ -6,6 +6,13 @@ Craig Vander Galien · Independent researcher · [ORCID](https://orcid.org/0009-
 
 I searched Gaia DR4 epoch photometry of white dwarfs selected from the Gentile Fusillo et al. (2021) catalog for unusually deep and repeated positive magnitude changes. I compared the candidate events with nearby stars observed in the same field of view and checked independent survey photometry and images. The pilot and all-sky screening methods are recorded in [pilot results](provenance/pilot-results.md) and [expansion results](provenance/expansion-results.md). The latter is an earlier discovery report; the later independent reviews supersede its durations, significances and interpretations.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/overview_timeline_dark.png">
+  <img alt="Timeline of fading episodes for six white dwarfs, 2015-2026: five Gaia-era episodes between 2016 and 2019, a repeat for WDJ0738-2025 in 2023-2025, and WDJ0558-1449's current low state from late 2024 through December 5, 2026" src="figures/overview_timeline_light.png">
+</picture>
+
+Each bar spans the first to last faint observation of an episode, labelled with its peak depth. Made by `scripts/make_overview_figure.py` from the dates and depths cited below.
+
 ## WDJ055851.55-144914.57 (WDJ0558-1449)
 
 RA 89.7148°, Dec -14.8208° (ICRS); Gaia DR4 **2992629136205665152**. Coordinates and identifier: [expansion results, candidate table](provenance/expansion-results.md).
