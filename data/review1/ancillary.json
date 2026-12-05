@@ -1,0 +1,207 @@
+{
+  "Legacy 0646": {
+    "shape": [
+      250,
+      250
+    ],
+    "finite_nonzero": 62500
+  },
+  "PS1 0646": 0,
+  "SkyMapper 0646": {
+    "total": 36,
+    "event": 0
+  },
+  "20190215102041-17": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "Legacy 0954": "500 Server Error: Internal Server Error for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=148.694838&dec=-45.676872&layer=ls-dr10&bands=r&size=250&pixscale=0.262",
+  "PS1 0954": 0,
+  "SkyMapper 0954": {
+    "total": 54,
+    "event": 15
+  },
+  "20190507112454-13": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190507112654-13": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190507113256-13": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190507113456-13": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190508110859-09": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190508111059-09": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190531090556-27": {
+    "shape": [
+      147,
+      255
+    ],
+    "finite_nonzero": 37485
+  },
+  "20190623081332-31": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190623083226-31": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190624081400-05": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190624081601-05": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190217153735-26": {
+    "shape": [
+      256,
+      255
+    ],
+    "finite_nonzero": 65280
+  },
+  "20190217153704-26": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20190217153613-26": {
+    "shape": [
+      256,
+      255
+    ],
+    "finite_nonzero": 65280
+  },
+  "20190217153638-26": {
+    "shape": [
+      256,
+      255
+    ],
+    "finite_nonzero": 65280
+  },
+  "20161221165342-09": {
+    "shape": [
+      255,
+      144
+    ],
+    "finite_nonzero": 36720
+  },
+  "20200306100017-05": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20200306095817-05": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20200306094426-09": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20191220145350-27": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 65025
+  },
+  "20151210155653-31": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 63571
+  },
+  "20180217135214-30": {
+    "shape": [
+      256,
+      253
+    ],
+    "finite_nonzero": 64058
+  },
+  "20151210155718-31": {
+    "shape": [
+      255,
+      255
+    ],
+    "finite_nonzero": 64404
+  },
+  "Legacy 1513": {
+    "shape": [
+      250,
+      250
+    ],
+    "finite_nonzero": 62500
+  },
+  "PS1 1513": 1,
+  "PS1 pixels 1513": {
+    "shape": [
+      250,
+      250
+    ],
+    "finite_nonzero": 62500
+  },
+  "SkyMapper 1513": {
+    "total": 0,
+    "event": 0
+  }
+}

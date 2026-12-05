@@ -1,0 +1,382 @@
+{
+  "SELECT b.main_id,b.otype,b.sp_type,i.id FROM basic b JOIN ident i ON b.oid=i.oidref WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',101.644102,-71.131086,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR3 5266565932888683904"
+    },
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR2 5266565932888683904"
+    }
+  ],
+  "SELECT b.main_id,r.bibcode,r.title FROM basic b JOIN has_ref h ON b.oid=h.oidref JOIN ref r ON h.oidbibref=r.oidbib WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',101.644102,-71.131086,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "bibcode": "2024A&A...682A...5V",
+      "title": "Classification and parameterization of a large {\\em Gaia} sample of white dwarfs using XP spectra."
+    },
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "bibcode": "2023A&A...677A.159T",
+      "title": "White dwarf spectral type-temperature distribution from {\\em Gaia} DR3 and the Virtual Observatory."
+    },
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "bibcode": "2019MNRAS.482.4570G",
+      "title": "A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS."
+    },
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "bibcode": "2018MNRAS.480.4505J",
+      "title": "A white dwarf catalogue from Gaia-DR2 and the Virtual Observatory."
+    },
+    {
+      "main_id": "Gaia DR3 5266565932888683904",
+      "bibcode": "2021MNRAS.508.3877G",
+      "title": "A catalogue of white dwarfs in Gaia EDR3."
+    }
+  ],
+  "object:\"101.644102 -71.131086:0.002778\"": {
+    "Error": "Unable to get results!",
+    "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.002778&in_equinox=J2000.0&in_csys=Equatorial&lon=06h46m34.5845s&lat=-71d07m51.9096s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+  },
+  "full:\"WDJ064634.62-710751.69\" OR full:\"064634.62\" OR full:\"J0646-7107\" OR full:\"5266565932888683904\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "all:\"WDJ064634.62-710751.69\" OR all:\"064634.62\" OR all:\"J0646-7107\" OR all:\"5266565932888683904\"": [],
+  "SELECT b.main_id,b.otype,b.sp_type,i.id FROM basic b JOIN ident i ON b.oid=i.oidref WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',148.694838,-45.676872,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR2 5411745104625657344"
+    },
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR3 5411745104625657344"
+    }
+  ],
+  "SELECT b.main_id,r.bibcode,r.title FROM basic b JOIN has_ref h ON b.oid=h.oidref JOIN ref r ON h.oidbibref=r.oidbib WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',148.694838,-45.676872,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "bibcode": "2024A&A...682A...5V",
+      "title": "Classification and parameterization of a large {\\em Gaia} sample of white dwarfs using XP spectra."
+    },
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "bibcode": "2023A&A...677A.159T",
+      "title": "White dwarf spectral type-temperature distribution from {\\em Gaia} DR3 and the Virtual Observatory."
+    },
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "bibcode": "2019MNRAS.482.4570G",
+      "title": "A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS."
+    },
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "bibcode": "2018MNRAS.480.4505J",
+      "title": "A white dwarf catalogue from Gaia-DR2 and the Virtual Observatory."
+    },
+    {
+      "main_id": "Gaia DR3 5411745104625657344",
+      "bibcode": "2021MNRAS.508.3877G",
+      "title": "A catalogue of white dwarfs in Gaia EDR3."
+    }
+  ],
+  "object:\"148.694838 -45.676872:0.002778\"": {
+    "Error": "Unable to get results!",
+    "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.002778&in_equinox=J2000.0&in_csys=Equatorial&lon=09h54m46.7611s&lat=-45d40m36.7392s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+  },
+  "full:\"WDJ095446.75-454036.93\" OR full:\"095446.75\" OR full:\"J0954-4540\" OR full:\"5411745104625657344\"": {
+    "numFound": 1,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "bibcode": "2023nap..book27036N",
+        "title": [
+          "Development and Application of Crash Severity Models for Highway Safety: Conduct of Research Report"
+        ]
+      }
+    ]
+  },
+  "all:\"WDJ095446.75-454036.93\" OR all:\"095446.75\" OR all:\"J0954-4540\" OR all:\"5411745104625657344\"": [],
+  "SELECT b.main_id,b.otype,b.sp_type,i.id FROM basic b JOIN ident i ON b.oid=i.oidref WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',228.357996,18.67435,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR3 1211746751082986880"
+    },
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "otype": "WD*",
+      "sp_type": "DA",
+      "id": "Gaia DR2 1211746751082986880"
+    }
+  ],
+  "SELECT b.main_id,r.bibcode,r.title FROM basic b JOIN has_ref h ON b.oid=h.oidref JOIN ref r ON h.oidbibref=r.oidbib WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',228.357996,18.67435,0.002778))=1": [
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "bibcode": "2024A&A...682A...5V",
+      "title": "Classification and parameterization of a large {\\em Gaia} sample of white dwarfs using XP spectra."
+    },
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "bibcode": "2019MNRAS.482.4570G",
+      "title": "A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS."
+    },
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "bibcode": "2019MNRAS.485.5573T",
+      "title": "Random Forest identification of the thin disc, thick disc, and halo Gaia-DR2 white dwarf population."
+    },
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "bibcode": "2018MNRAS.480.4505J",
+      "title": "A white dwarf catalogue from Gaia-DR2 and the Virtual Observatory."
+    },
+    {
+      "main_id": "Gaia DR3 1211746751082986880",
+      "bibcode": "2021MNRAS.508.3877G",
+      "title": "A catalogue of white dwarfs in Gaia EDR3."
+    }
+  ],
+  "object:\"228.357996 +18.67435:0.002778\"": {
+    "Error": "Unable to get results!",
+    "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.002778&in_equinox=J2000.0&in_csys=Equatorial&lon=15h13m25.919s&lat=%2B18d40m27.66s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+  },
+  "full:\"WDJ151325.92+184027.05\" OR full:\"151325.92\" OR full:\"J1513+1840\" OR full:\"J151325.90+184027.2\" OR full:\"1211746751082986880\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "all:\"WDJ151325.92+184027.05\" OR all:\"151325.92\" OR all:\"J1513+1840\" OR all:\"J151325.90+184027.2\" OR all:\"1211746751082986880\"": [],
+  "(abs:\"white dwarf\" OR abs:\"white dwarfs\") AND (abs:\"occultation\" OR abs:\"obscuration\" OR abs:\"dimming\" OR abs:\"Gaia DR4\") AND entdate:[2026-12-02 TO 2026-12-05]": {
+    "numFound": 4,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "bibcode": "2026arXiv261205617E",
+        "title": [
+          "A magnetic white dwarf merger product orbiting the nearest known black hole"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261203650G",
+        "title": [
+          "Gaia Data Release 4 : Mass-luminosity relation"
+        ],
+        "publisher": "CUL"
+      },
+      {
+        "bibcode": "2026arXiv261204279G",
+        "title": [
+          "Gaia Data Release 4: Dormant black holes discovered in binaries"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261203738G",
+        "title": [
+          "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability"
+        ],
+        "publisher": "CUL"
+      }
+    ]
+  },
+  "all:\"white dwarf\" AND (all:\"dimming\" OR all:\"obscuration\" OR all:\"occultation\" OR all:\"Gaia DR4\") AND submittedDate:[202612020000 TO 202612052359]": [
+    [
+      "http://arxiv.org/abs/2612.04279v1",
+      "Gaia Data Release 4: Dormant black holes discovered in binaries"
+    ],
+    [
+      "http://arxiv.org/abs/2612.06171v1",
+      "Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03738v1",
+      "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03650v1",
+      "Gaia Data Release 4 : Mass-luminosity relation"
+    ],
+    [
+      "http://arxiv.org/abs/2612.05617v1",
+      "A magnetic white dwarf merger product orbiting the nearest known black hole"
+    ]
+  ],
+  "PDF 2609.08923": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  },
+  "PDF 2609.34868": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  },
+  "PDF 2012.00035": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  },
+  "PDF 2502.05502": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  },
+  "PDF 2509.15133": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  },
+  "PDF 2404.04422": {
+    "0646": {
+      "WDJ064634.62-710751.69": 0,
+      "064634.62": 0,
+      "J0646-7107": 0,
+      "5266565932888683904": 0,
+      "064634": 0,
+      "0646-7107": 0
+    },
+    "0954": {
+      "WDJ095446.75-454036.93": 0,
+      "095446.75": 0,
+      "J0954-4540": 0,
+      "5411745104625657344": 0,
+      "095446": 0,
+      "0954-4540": 0
+    },
+    "1513": {
+      "WDJ151325.92+184027.05": 0,
+      "151325.92": 0,
+      "J1513+1840": 0,
+      "J151325.90+184027.2": 0,
+      "1211746751082986880": 0,
+      "151325": 0,
+      "1513+1840": 0
+    }
+  }
+}

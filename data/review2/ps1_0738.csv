@@ -1,0 +1,4 @@
+projcell,subcell,ra,dec,filter,mjd,type,filename,shortname,badflag
+823,87,114.717209,-20.418226,g,0.0,stack,/rings.v3.skycell/0823/087/rings.v3.skycell.0823.087.stk.g.unconv.fits,rings.v3.skycell.0823.087.stk.g.unconv.fits,0
+823,87,114.717209,-20.418226,i,0.0,stack,/rings.v3.skycell/0823/087/rings.v3.skycell.0823.087.stk.i.unconv.fits,rings.v3.skycell.0823.087.stk.i.unconv.fits,0
+823,87,114.717209,-20.418226,r,0.0,stack,/rings.v3.skycell/0823/087/rings.v3.skycell.0823.087.stk.r.unconv.fits,rings.v3.skycell.0823.087.stk.r.unconv.fits,0

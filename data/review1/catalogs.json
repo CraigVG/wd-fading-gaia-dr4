@@ -1,0 +1,86 @@
+{
+  "0646 J/A+A/682/A5/catalog": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F682%2FA5%2Fcatalog&-c=101.644102+-71.131086&-c.rs=8&-out=GaiaDR3%2CSpType%2CPDA%2CPDB%2CPDO%2CPDC%2CPDQ%2CPDZ&-out.max=15",
+    "http": 200,
+    "lines": [
+      "GaiaDR3\tSpType\tPDA\tPDB\tPDO\tPDC\tPDQ\tPDZ",
+      "-------------------\t---\t-----\t-----\t-----\t-----\t-----\t-----",
+      "5266565932888683904\tDA \t 0.98\t 0.00\t 0.00\t 0.00\t 0.00\t 0.00"
+    ],
+    "warnings": []
+  },
+  "0646 B/vsx/vsx": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=101.644102+-71.131086&-c.rs=8&-out=Name%2CType%2CPeriod&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "0646 I/358/veb": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=101.644102+-71.131086&-c.rs=8&-out=Source%2CFreq&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "0646 J/ApJ/912/125/table5": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F912%2F125%2Ftable5&-c=101.644102+-71.131086&-c.rs=8&-out=%2A&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "0954 J/A+A/682/A5/catalog": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F682%2FA5%2Fcatalog&-c=148.694838+-45.676872&-c.rs=8&-out=GaiaDR3%2CSpType%2CPDA%2CPDB%2CPDO%2CPDC%2CPDQ%2CPDZ&-out.max=15",
+    "http": 200,
+    "lines": [
+      "GaiaDR3\tSpType\tPDA\tPDB\tPDO\tPDC\tPDQ\tPDZ",
+      "-------------------\t---\t-----\t-----\t-----\t-----\t-----\t-----",
+      "5411745104625657344\tDA \t 1.00\t 0.00\t 0.00\t 0.00\t 0.00\t 0.00"
+    ],
+    "warnings": []
+  },
+  "0954 B/vsx/vsx": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=148.694838+-45.676872&-c.rs=8&-out=Name%2CType%2CPeriod&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "0954 I/358/veb": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=148.694838+-45.676872&-c.rs=8&-out=Source%2CFreq&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "0954 J/ApJ/912/125/table5": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F912%2F125%2Ftable5&-c=148.694838+-45.676872&-c.rs=8&-out=%2A&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "1513 J/A+A/682/A5/catalog": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F682%2FA5%2Fcatalog&-c=228.357996+%2B18.67435&-c.rs=8&-out=GaiaDR3%2CSpType%2CPDA%2CPDB%2CPDO%2CPDC%2CPDQ%2CPDZ&-out.max=15",
+    "http": 200,
+    "lines": [
+      "GaiaDR3\tSpType\tPDA\tPDB\tPDO\tPDC\tPDQ\tPDZ",
+      "-------------------\t---\t-----\t-----\t-----\t-----\t-----\t-----",
+      "1211746751082986880\tDA \t 0.94\t 0.00\t 0.00\t 0.01\t 0.00\t 0.01"
+    ],
+    "warnings": []
+  },
+  "1513 B/vsx/vsx": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=228.357996+%2B18.67435&-c.rs=8&-out=Name%2CType%2CPeriod&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "1513 I/358/veb": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=228.357996+%2B18.67435&-c.rs=8&-out=Source%2CFreq&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  },
+  "1513 J/ApJ/912/125/table5": {
+    "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F912%2F125%2Ftable5&-c=228.357996+%2B18.67435&-c.rs=8&-out=%2A&-out.max=15",
+    "http": 200,
+    "lines": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+target,catalog,rows,positions,id_match,nearest,separation_arcsec
+0558,https://www.aip.de/documents/420/2026_polars_candsvot/,265,265,False,1RXSJ060033.1-270918,44426.785333687585
+0738,https://www.aip.de/documents/420/2026_polars_candsvot/,265,265,False,VV Pup,31088.95150209096
+0514,https://www.aip.de/documents/420/2026_polars_candsvot/,265,265,False,Paloma,6641.544423010482
+0558,https://www.aip.de/documents/384/larps/,33,33,False,ZTF J054247.38+051856.1,73894.82810013648
+0738,https://www.aip.de/documents/384/larps/,33,33,False,SDSS J085336.03+072033.5,119837.35861212901
+0514,https://www.aip.de/documents/384/larps/,33,33,False,ZTF J054800.74+263821.4,61148.66801231441

@@ -1,0 +1,157 @@
+{
+  "ADS full:\"145540.89+175351.74\"": "500 Server Error: INTERNAL SERVER ERROR for url: https://ui.adsabs.harvard.edu/v1/search/query?q=full%3A%22145540.89%2B175351.74%22&fl=bibcode%2Ctitle&rows=60",
+  "ADS full:\"145540.88+175351.8\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"1188363918331170048\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"TIC 1100540607\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"ZTF20aaghorl\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"J1455+1753\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"145540.89\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS full:\"145540.88\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS object translation object:\"SDSS J145540.88+175351.8\"": {
+    "query": "((=abs:\"SDSS J145540.88+175351.8\" OR simbid:\"0\" OR nedid:\"0\") database:astronomy)"
+  },
+  "ADS object:\"SDSS J145540.88+175351.8\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS object translation object:\"223.920379 +17.897761:0.002778\"": {
+    "Error": "Unable to get results!",
+    "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.002778&in_equinox=J2000.0&in_csys=Equatorial&lon=14h55m40.891s&lat=%2B17d53m51.9396s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+  },
+  "ADS (abs:\"Gaia DR4\" OR abs:\"Gaia Data Release 4\") AND (abs:\"white dwarf\" OR abs:\"white dwarfs\") AND entdate:[2026-12-02 TO 2026-12-05]": {
+    "numFound": 4,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "bibcode": "2026arXiv261203650G",
+        "title": [
+          "Gaia Data Release 4 : Mass-luminosity relation"
+        ],
+        "publisher": "CUL"
+      },
+      {
+        "bibcode": "2026arXiv261204279G",
+        "title": [
+          "Gaia Data Release 4: Dormant black holes discovered in binaries"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261205617E",
+        "title": [
+          "A magnetic white dwarf merger product orbiting the nearest known black hole"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261203738G",
+        "title": [
+          "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability"
+        ],
+        "publisher": "CUL"
+      }
+    ]
+  },
+  "ADS bibcode:2021ApJ...912..125G": {
+    "numFound": 1,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "bibcode": "2021ApJ...912..125G",
+        "title": [
+          "I Spy Transits and Pulsations: Empirical Variability in White Dwarfs Using Gaia and the Zwicky Transient Facility"
+        ],
+        "publisher": "IOP"
+      }
+    ]
+  },
+  "arXiv all:\"145540.89+175351.74\" OR all:\"145540.88+175351.8\" OR all:\"1188363918331170048\" OR all:\"TIC 1100540607\" OR all:\"ZTF20aaghorl\" OR all:\"J1455+1753\"": [],
+  "arXiv (all:\"Gaia DR4\" OR all:\"Gaia Data Release 4\") AND all:\"white dwarf\" AND submittedDate:[202612020000 TO 202612052359]": [
+    "http://arxiv.org/abs/2612.03650v1 Gaia Data Release 4 : Mass-luminosity relation",
+    "http://arxiv.org/abs/2612.04279v1 Gaia Data Release 4: Dormant black holes discovered in binaries",
+    "http://arxiv.org/abs/2612.03738v1 Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability",
+    "http://arxiv.org/abs/2612.06171v1 Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets",
+    "http://arxiv.org/abs/2612.05617v1 A magnetic white dwarf merger product orbiting the nearest known black hole"
+  ],
+  "SIMBAD SELECT b.main_id,r.bibcode,r.title FROM basic b JOIN has_ref h ON b.oid=h.oidref\nJOIN ref r ON h.oidbibref=r.oidbib WHERE CONTAINS(POINT('ICRS',b.ra,b.dec),\nCIRCLE('ICRS',223.920379,17.897761,0.002778))=1 ORDER BY bibcode": {
+    "http": 200,
+    "output": "main_id,bibcode,title\n\"SDSS J145540.88+175351.8\",\"2011MNRAS.417.1210G\",\"DA white dwarfs in Sloan Digital Sky Survey Data Release 7 and a search  for infrared excess emission.\"\n\"SDSS J145540.88+175351.8\",\"2018MNRAS.480.4505J\",\"A white dwarf catalogue from Gaia-DR2 and the Virtual Observatory.\"\n\"SDSS J145540.88+175351.8\",\"2019MNRAS.482.4570G\",\"A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS.\"\n\"SDSS J145540.88+175351.8\",\"2021ApJ...912..125G\",\"I spy transits and pulsations: empirical variability in white dwarfs using Gaia and the Zwicky Transient Facility.\"\n\"SDSS J145540.88+175351.8\",\"2021MNRAS.508.3877G\",\"A catalogue of white dwarfs in Gaia EDR3.\"\n\"SDSS J145540.88+175351.8\",\"2023A&A...677A.159T\",\"White dwarf spectral type-temperature distribution from {\\em Gaia} DR3 and the Virtual Observatory.\"\n\"SDSS J145540.88+175351.8\",\"2024A&A...682A...5V\",\"Classification and parameterization of a large {\\em Gaia} sample of white dwarfs using XP spectra.\"\n"
+  },
+  "VizieR {'-source': 'J/ApJ/912/125/table5', '-c': '223.920379 +17.897761', '-c.rs': '5', '-out.all': '1'}": {
+    "http": 200,
+    "output": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-12-05T18:02:09 [V7.6.1]\n#   In case of problem, please report to:\[redacted email]\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-12-05T18:02:09\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F912%2F125%2Ftable5&-c=223.920379+%2B17.897761&-c.rs=5&-out.all=1\t  Full request URL\n#INFO\tcontact=[redacted email]\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n#INFO\tMaxTuples=50000\t\n#INFO\t-c=223.920379+17.897761,rs=5.\t\n#Constraint -out.all=1\n\n#RESOURCE=yCat_19120125\n#Name: J/ApJ/912/125\n#Title: Variable white dwarfs from Gaia & ZTF photometry (Guidry+, 2021)\n#INFO\tivoid=ivo://cds.vizier/j/apj/912/125\t    IVOID of underlying data collection\n#INFO\tdata_ivoid=ivo://cds.vizier/j/apj/912/125\t    IVOID of underlying data collection\n#INFO\tcreator=Guidry J.A.\t    First author or institution\n#INFO\tcites=bibcode:2021ApJ...912..125G\t    Article or Data origin sources\n#INFO\tjournal=ApJ\t    Journal name\n#INFO\toriginal_date=2021\t    Year of the article publication\n#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/912/125\t    Dataset landing page\n#INFO\tcitation=doi:10.26093/cds/vizier.19120125\t    Dataset identifier that can be used for citation\n#INFO\tpublication_date=2023-01-10\t    Date of first publication in the data centre\n#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI\n#Coosys\tH_2015.500:\tICRS\n#Table\tJ_ApJ_912_125_table5:\n#Name: J/ApJ/912/125/table5\n#Title: Table of parameters and metrics for the combined Gaia and ZTF top 1% (see Appendix F)\n#Column\t_r\t(F4.2)\tDistance from center (223.92038+17.89776)[ICRS], at Epoch=J2015.5\t[ucd=pos.angDistance]\n#Column\trecno\t(I8)\tRecord number assigned by the VizieR team. Should Not be used for identification.\t[ucd=meta.record]\n#Column\tWD\t(A20)\tName of the source (JHHMMSS.ss+DDMMSS.ss) (1)\t[ucd=meta.id;meta.main]\n#Column\tnZZ\t(I3)\tDisplay the pulsation sp. data for this newly confirmed ZZ Cetis (link to Table 6)\t[ucd=meta.ref.url]\n#Column\tRA_ICRS\t(F9.5)\tGaia DR2 right ascension (ICRS) at Ep=2015.5\t[ucd=pos.eq.ra;meta.main]\n#Column\tDE_ICRS\t(F9.5)\t[-23.4/77.3] Gaia DR2 declination (ICRS) at Ep=2015.5\t[ucd=pos.eq.dec;meta.main]\n#Column\tClass\t(A3)\tClassification (2)\t[ucd=src.class]\n#Column\tR\t(F6.1)\t[12.9/1616] Rank parameter (see Section 3.4)\t[ucd=src.var.index]\n#Column\tVar1\t(F4.1)\t[1.4/55] ZTF light-curve metric (V_ZTF_; see Section 3.2)\t[ucd=src.var.index]\n#Column\tVar2\t(F4.1)\t[0.3/46] Gaia variability metric (V_G_; see Section 3.1)\t[ucd=src.var.index]\n#Column\tNA\t(I2)\t[0/15] ZTF Alert variability metric (N_A_; see Section 3.3)\t[ucd=src.var.index]\n#Column\tGmag\t(F4.1)\t[15/19.2] Average observed Gaia DR2 G-band magnitude\t[ucd=phot.mag;em.opt]\n#Column\tTeff\t(I5)\t[7240/15690] Effective temperature (3)\t[ucd=phys.temperature.effective]\n#Column\tlogg\t(F4.1)\t[7/9] Log of surface gravity (3)\t[ucd=phys.gravity]\n#Column\tObs\t(a9)\tObservatory (4)\t[ucd=meta.id;instr.obsty]\n#Column\tGaia\t(A4)\tDisplay data from Gaia DR2 (I/345)\t[ucd=meta.ref.url]\n#Column\tSimbadName\t(f)\tSimbad column added by the CDS\t[ucd=meta.id]\n#Column\t_RA.icrs\t(F9.5)\tRight ascension (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)\t[ucd=pos.eq.ra]\n#Column\t_DE.icrs\t(F9.5)\tDeclination (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)\t[ucd=pos.eq.dec]\n_r\trecno\tWD\tnZZ\tRA_ICRS\tDE_ICRS\tClass\tR\tVar1\tVar2\tNA\tGmag\tTeff\tlogg\tObs\tGaia\tSimbadName\t_RA.icrs\t_DE.icrs\narcsec\t \t \t \tdeg\tdeg\t \t \t \t \t \tmag\tK\t[cm/s2]\t \t \t \tdeg\tdeg\n----\t--------\t--------------------\t---\t---------\t---------\t---\t------\t----\t----\t--\t----\t-----\t----\t---------\t----\t----------------------------\t---------\t---------\n0.00\t      80\tJ145540.89+175351.74\t  0\t223.92038\t+17.89776\tV  \t  31.7\t 2.1\t 8.4\t 2\t17.4\t10810\t 8.0\t         \tGaia\tGaia DR2 1188363918331170048\t223.92038\t+17.89776\n\n"
+  },
+  "Full text 2012.00035": {
+    "url": "https://arxiv.org/html/2012.00035",
+    "matches": {
+      "145540": 1,
+      "1455+1753": 0,
+      "1188363918331170048": 0,
+      "1100540607": 0
+    }
+  },
+  "Full text 2502.05502": {
+    "url": "https://arxiv.org/html/2502.05502",
+    "matches": {
+      "145540": 0,
+      "1455+1753": 0,
+      "1188363918331170048": 0,
+      "1100540607": 0
+    }
+  },
+  "Full text 2509.15133": {
+    "url": "https://arxiv.org/html/2509.15133",
+    "matches": {
+      "145540": 0,
+      "1455+1753": 0,
+      "1188363918331170048": 0,
+      "1100540607": 0
+    }
+  },
+  "Full text 2404.04422": {
+    "url": "https://arxiv.org/html/2404.04422",
+    "matches": {
+      "145540": 0,
+      "1455+1753": 0,
+      "1188363918331170048": 0,
+      "1100540607": 0
+    }
+  }
+}

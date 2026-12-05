@@ -1,0 +1,178 @@
+{
+  "SIMBAD refs 0558": "main_id,ra,dec,bibcode,title\n\"Gaia DR3 2992629136205665152\",89.71477621862999,-14.82071967457,\"2019MNRAS.482.4570G\",\"A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS.\"\n\"Gaia DR3 2992629136205665152\",89.71477621862999,-14.82071967457,\"2021MNRAS.508.3877G\",\"A catalogue of white dwarfs in Gaia EDR3.\"\n",
+  "SIMBAD identifiers 0558": "main_id,ra,dec,id\n\"Gaia DR3 2992629136205665152\",89.71477621862999,-14.82071967457,\"Gaia DR2 2992629136205665152\"\n\"Gaia DR3 2992629136205665152\",89.71477621862999,-14.82071967457,\"Gaia DR3 2992629136205665152\"\n",
+  "ADS full:\"2992629136205665152\" OR full:\"0558-1449\" OR full:\"Gaia DR2 2992629136205665152\" OR full:\"Gaia DR3 2992629136205665152\" OR full:\"WDJ055851.55-144914.57\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS object:\"89.714772 -14.82079:0.003\"": {
+    "translation": {
+      "Error": "Unable to get results!",
+      "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.003&in_equinox=J2000.0&in_csys=Equatorial&lon=05h58m51.5453s&lat=-14d49m14.844s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+    },
+    "results": null
+  },
+  "arXiv all:\"2992629136205665152\" OR all:\"0558-1449\" OR all:\"Gaia DR2 2992629136205665152\" OR all:\"Gaia DR3 2992629136205665152\" OR all:\"WDJ055851.55-144914.57\"": [],
+  "SIMBAD refs 0738": "main_id,ra,dec,bibcode,title\n\"Gaia DR3 5715469077082604032\",114.71720827662001,-20.41810843976,\"2019MNRAS.482.4570G\",\"A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS.\"\n\"Gaia DR3 5715469077082604032\",114.71720827662001,-20.41810843976,\"2021MNRAS.508.3877G\",\"A catalogue of white dwarfs in Gaia EDR3.\"\n",
+  "SIMBAD identifiers 0738": "main_id,ra,dec,id\n\"Gaia DR3 5715469077082604032\",114.71720827662001,-20.41810843976,\"Gaia DR2 5715469077082604032\"\n\"Gaia DR3 5715469077082604032\",114.71720827662001,-20.41810843976,\"Gaia DR3 5715469077082604032\"\n",
+  "ADS full:\"5715469077082604032\" OR full:\"0738-2025\" OR full:\"Gaia DR2 5715469077082604032\" OR full:\"Gaia DR3 5715469077082604032\" OR full:\"WDJ073852.13-202505.20\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS object:\"114.717209 -20.418226:0.003\"": {
+    "translation": {
+      "Error": "Unable to get results!",
+      "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.003&in_equinox=J2000.0&in_csys=Equatorial&lon=07h38m52.1302s&lat=-20d25m05.6136s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+    },
+    "results": null
+  },
+  "arXiv all:\"5715469077082604032\" OR all:\"0738-2025\" OR all:\"Gaia DR2 5715469077082604032\" OR all:\"Gaia DR3 5715469077082604032\" OR all:\"WDJ073852.13-202505.20\"": [],
+  "SIMBAD refs 0514": "main_id,ra,dec,bibcode,title\n\"Gaia DR3 207188917421015808\",78.73067476745,42.21733436556,\"2019MNRAS.482.4570G\",\"A Gaia Data Release 2 catalogue of white dwarfs and a comparison with SDSS.\"\n\"Gaia DR3 207188917421015808\",78.73067476745,42.21733436556,\"2018MNRAS.480.4505J\",\"A white dwarf catalogue from Gaia-DR2 and the Virtual Observatory.\"\n\"Gaia DR3 207188917421015808\",78.73067476745,42.21733436556,\"2021MNRAS.508.3877G\",\"A catalogue of white dwarfs in Gaia EDR3.\"\n",
+  "SIMBAD identifiers 0514": "main_id,ra,dec,id\n\"Gaia DR3 207188917421015808\",78.73067476745,42.21733436556,\"Gaia DR2 207188917421015808\"\n\"Gaia DR3 207188917421015808\",78.73067476745,42.21733436556,\"Gaia DR3 207188917421015808\"\n",
+  "ADS full:\"207188917421015808\" OR full:\"0514+4213\" OR full:\"Gaia DR2 207188917421015808\" OR full:\"Gaia DR3 207188917421015808\" OR full:\"WDJ051455.36+421302.40\" OR full:\"ZTF19aadnbck\"": {
+    "numFound": 0,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "ADS object:\"78.730658 +42.217498:0.003\"": {
+    "translation": {
+      "Error": "Unable to get results!",
+      "Error Info": "SIMBAD returned status 404, NED cone search failed (HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Max retries exceeded with url: /cgi-bin/objsearch?of=ascii_bar&search_type=Near+Position+Search&img_stamp=NO&list_limit=5&zv_breaker=30000.0&obj_sort=Distance+to+search+center&out_equinox=J2000.0&out_csys=Equatorial&nmp_op=ANY&ot_include=ANY&z_unit=z&z_value1=&z_value2=&z_constraint=Unconstrained&corr_z=1&omegav=0.73&omegam=0.27&hconst=73&radius=0.003&in_equinox=J2000.0&in_csys=Equatorial&lon=05h14m55.3579s&lat=%2B42d13m02.9928s (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1123)'))))"
+    },
+    "results": null
+  },
+  "arXiv all:\"207188917421015808\" OR all:\"0514+4213\" OR all:\"Gaia DR2 207188917421015808\" OR all:\"Gaia DR3 207188917421015808\" OR all:\"WDJ051455.36+421302.40\" OR all:\"ZTF19aadnbck\"": [],
+  "ADS (abs:\"white dwarf\" OR abs:\"white dwarfs\") AND entdate:[2026-12-02 TO 2026-12-05]": {
+    "numFound": 9,
+    "start": 0,
+    "numFoundExact": true,
+    "docs": [
+      {
+        "bibcode": "2026arXiv261204510P",
+        "title": [
+          "Could all long-period radio transients be white dwarf binaries?"
+        ]
+      },
+      {
+        "bibcode": "2026CQGra..43v5030M",
+        "title": [
+          "Detecting classical nova-like explosions with LISA"
+        ],
+        "publisher": "IOP"
+      },
+      {
+        "bibcode": "2026arXiv261202802K",
+        "title": [
+          "A possible explanation for the ultraviolet-optical abundance discrepancy in cool DQ white dwarfs"
+        ],
+        "publisher": "CUL"
+      },
+      {
+        "bibcode": "2026arXiv261203980A",
+        "title": [
+          "Dark Companions of Extremely Low-mass White Dwarfs Must Be Compact Objects"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261205617E",
+        "title": [
+          "A magnetic white dwarf merger product orbiting the nearest known black hole"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261203650G",
+        "title": [
+          "Gaia Data Release 4 : Mass-luminosity relation"
+        ],
+        "publisher": "CUL"
+      },
+      {
+        "bibcode": "2026arXiv261203738G",
+        "title": [
+          "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability"
+        ],
+        "publisher": "CUL"
+      },
+      {
+        "bibcode": "2026arXiv261204279G",
+        "title": [
+          "Gaia Data Release 4: Dormant black holes discovered in binaries"
+        ]
+      },
+      {
+        "bibcode": "2026arXiv261203590W",
+        "title": [
+          "XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleus"
+        ],
+        "publisher": "CUL"
+      }
+    ]
+  },
+  "arXiv (all:\"white dwarf\" OR all:\"white dwarfs\") AND submittedDate:[202612020000 TO 202612052359]": [
+    [
+      "http://arxiv.org/abs/2612.04510v1",
+      "Could all long-period radio transients be white dwarf binaries?"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03980v1",
+      "Dark Companions of Extremely Low-mass White Dwarfs Must Be Compact Objects"
+    ],
+    [
+      "http://arxiv.org/abs/2612.05617v1",
+      "A magnetic white dwarf merger product orbiting the nearest known black hole"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03650v1",
+      "Gaia Data Release 4 : Mass-luminosity relation"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03738v1",
+      "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability"
+    ],
+    [
+      "http://arxiv.org/abs/2612.04279v1",
+      "Gaia Data Release 4: Dormant black holes discovered in binaries"
+    ],
+    [
+      "http://arxiv.org/abs/2612.06171v1",
+      "Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets"
+    ],
+    [
+      "http://arxiv.org/abs/2612.03590v1",
+      "XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleus"
+    ]
+  ],
+  "2609.08923": {
+    "nchar": 243369,
+    "matches": {
+      "2992629136205665152": 0,
+      "055851": 0,
+      "0558-1449": 0,
+      "5715469077082604032": 0,
+      "073852": 0,
+      "0738-2025": 0,
+      "207188917421015808": 0,
+      "051455": 0,
+      "0514+4213": 0
+    }
+  },
+  "2609.34868": {
+    "nchar": 126079,
+    "matches": {
+      "2992629136205665152": 0,
+      "055851": 0,
+      "0558-1449": 0,
+      "5715469077082604032": 0,
+      "073852": 0,
+      "0738-2025": 0,
+      "207188917421015808": 0,
+      "051455": 0,
+      "0514+4213": 0
+    }
+  }
+}
